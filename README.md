@@ -23,8 +23,8 @@ Everything runs on your Mac. The app makes no network calls.
 Requires macOS 14 or later and the Swift 6 Command Line Tools (`xcode-select --install`). Full Xcode is not needed.
 
 ```bash
-git clone https://github.com/alphatango-sonar/imgcrop.git
-cd imgcrop
+git clone https://github.com/alphatango-sonar/bulkcrop.git
+cd bulkcrop
 scripts/build.sh --install
 ```
 
